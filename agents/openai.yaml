@@ -1,7 +1,7 @@
 interface:
   display_name: "Hebrew Technical Articles"
   short_description: "Natural, rigorous Hebrew technical writing"
-  default_prompt: "Use $write-hebrew-technical-articles to draft or revise a natural, rigorous Hebrew cybersecurity article."
+  default_prompt: "Use $write-hebrew-technical-articles to draft or revise a technically deep article. Follow the skill instructions in English and write the reader-facing result in natural Hebrew."
 
 policy:
   allow_implicit_invocation: true

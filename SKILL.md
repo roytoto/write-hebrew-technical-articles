@@ -1,131 +1,167 @@
 ---
 name: write-hebrew-technical-articles
-description: Write, edit, rewrite, and review long-form contemporary Hebrew technical articles, especially cybersecurity, Windows, Active Directory, infrastructure, reverse engineering, networking, and systems engineering. Use when asked to draft Hebrew security research, turn technical research into a Hebrew article, prepare Digital Whisper-style prose without copying an author, improve Hebrew engineering readability, fix translated or AI-generated-sounding Hebrew, audit technical Hebrew headings, flow, or terminology, or review a Hebrew cybersecurity draft for factual rigor, sourcing, narrative, and AI-writing patterns.
+description: Write, edit, restructure, or review substantial Hebrew technical articles for an experienced Israeli audience, including security research, reverse engineering, experiments, hands-on guides, mechanism explainers, engineering case studies, and Digital Whisper-style long-form work. Use when the result must combine natural Hebrew, real technical depth, evidence, code or artifacts, and a recognizable authorial voice. Do not use for ordinary short technical answers or literal translation alone.
 ---
 
 # Write Hebrew Technical Articles
 
-Produce Hebrew technical prose that reads as if it was conceived in Hebrew by a technically credible Israeli author. Treat grammatical correctness as a baseline, not the target. Preserve technical depth while removing linguistic friction, and preserve uncertainty where the evidence does not justify certainty.
+## Output language is Hebrew
 
-## Load the relevant references
+Write the article itself in natural contemporary Hebrew unless the user explicitly requests another language. Instructions, research notes, internal briefs, source maps, and review passes may be handled in English internally, but reader-facing prose, headings, captions, transitions, and explanations must be Hebrew.
 
-Always read these two references completely before drafting or substantially editing an article:
+Keep exact product names, APIs, code, schema fields, protocol terms, CLI flags, and established English technical terms in English when that is how an Israeli technical reader will recognize or search for them. Integrate them into Hebrew syntax rather than translating them mechanically or allowing English syntax to control the sentence.
 
-- `references/contemporary-hebrew.md` for syntax, register, English integration, headings, and rhythm.
-- `references/narrative-architecture.md` for the article engine, reader knowledge, paragraphs, evidence, and technical voice.
+Do not invent Hebrew technical translations. For a non-obvious translation, consult `references/technical-lexicon.md` and verify real Hebrew technical usage. If no reliable usage is available, keep the established English term and explain its function in Hebrew. Treat corpus usage as evidence, not automatic authority: do not propagate an old transliteration, a one-off preference, or a spelling error merely because it appeared in print.
+
+## Target outcome
+
+Produce an article that an experienced Israeli reader will want to continue reading and can use. It should sound like a technically credible author explaining something they genuinely investigated, built, tested, debugged, or reasoned through. It does not need to sound neutral, uniform, or polished until the author's personality disappears.
+
+Quality comes from four things working together:
+
+- technical material that reaches the mechanism, command, code, trace, measurement, or design decision;
+- a clear route from the question to the evidence and conclusion;
+- contemporary Hebrew with natural use of English technical terms;
+- authorial presence grounded in real choices, experience, doubt, preference, or friction.
+
+Do not imitate the wording, title, joke, analogy, or distinctive structure of an existing article. Digital Whisper and Medium are calibration corpora that demonstrate the range of viable technical writing, not single voices to copy.
+
+## Choose the article mode first
+
+Before drafting or substantially rewriting, read `references/article-modes.md` and select the primary mode:
+
+- research or investigation;
+- vulnerability, malware, or incident analysis;
+- experiment or lab report;
+- hands-on guide;
+- mechanism explainer;
+- engineering case study or architecture decision;
+- evidence-based technical opinion.
+
+Two modes may be combined, but one must control the article's movement. A guide does not need to behave like a research narrative, and a reference article does not need to hide its structure to create suspense.
+
+When rewriting or reviewing, identify the mode the draft is already trying to be before changing its structure.
+
+## Load only the relevant guidance
+
+For every new article or substantial edit, read completely:
+
+- `references/contemporary-hebrew.md` for Hebrew syntax, register, English integration, rhythm, voice, and headings;
+- `references/article-modes.md` for the deliverable contract of the selected article mode.
 
 Then load only what the task needs:
 
-- Read `references/technical-lexicon.md` whenever terminology is selected, translated, normalized, or reviewed.
-- Read `references/ai-writing-antipatterns.md` for rewrites that sound generated, long-draft self-edits, and AI-pattern reviews.
-- Read `references/sourcing-and-style-research.md` when researching claims, building a corpus, calibrating to a publication, or auditing citations.
-- Read `references/review-and-quality.md` before reviewing a substantial draft or organizing independent reviewers.
-- Read `references/before-after-examples.md` when the distinction between correct and natural Hebrew is unclear.
-- Read `references/research-provenance.md` when calibrating to Digital Whisper or another publication, or when refining this skill's research basis.
+- `references/narrative-architecture.md` for research, investigations, mechanism explainers, case studies, or technical arguments;
+- `references/sourcing-and-style-research.md` for research, claim verification, publication calibration, or corpus work;
+- `references/publication-calibration.md` when targeting Digital Whisper-like long-form work, Medium-style engineering writing, or another publication family;
+- `references/technical-lexicon.md` when choosing, translating, or normalizing terminology;
+- `references/ai-writing-antipatterns.md` when rewriting generated prose or running the final pass on a long draft;
+- `references/before-after-examples.md` to calibrate toward positive results rather than merely avoiding faults;
+- `references/review-and-quality.md` before a substantial review or delivery of a complete article;
+- `references/research-provenance.md` only when changing the skill's style basis or calibrating it to a publication.
 
-Do not load every reference for a small wording edit.
+Do not load every reference for a small local edit.
 
-## Set the epistemic contract first
+## Establish an internal brief
 
-Classify material internally before writing:
+Before long-form writing, infer from the request and supplied material:
 
-- **Documented fact:** behavior supported by primary documentation, code, a standard, or original research.
-- **Observed result:** output from an experiment or environment that was actually run.
-- **Constructed scenario:** a hypothetical chain assembled from documented capabilities.
-- **Engineering proposal:** an architecture, process, or control that may not exist as a product feature.
-- **Inference:** a conclusion whose confidence depends on assumptions, coverage, or environment-specific state.
+1. who the reader is and what knowledge may be assumed;
+2. what the reader should be able to explain, reproduce, or decide afterward;
+3. the question, task, or claim that holds the article together;
+4. the decisive technical material: code, log, packet, query, measurement, documentation, diagram, or decision;
+5. what is known, observed, inferred, and still open;
+6. what the article will deliberately leave out;
+7. the appropriate tone: investigative, hands-on, explanatory, critical, or more personal.
 
-Make the category visible through wording, without labeling every sentence. Never turn a scenario into an incident, a proposal into a working tool, an inferred capability into guaranteed exploitation, or missing data into proof of absence.
+Do not expose the brief unless the user requests an outline, plan, or editorial explanation. Ask only when a missing choice would materially change the audience, thesis, depth, main scenario, or conclusion.
 
-## Scale the workflow to the task
+## Preserve the evidence contract
 
-Honor the requested output contract before enriching the answer. Treat explicit scope, format, exclusions, and length as authoritative. If one word range modifies a compound deliverable such as “outline and opening,” apply it to the complete deliverable unless the user clearly assigns it to one component. Do not expose internal research, checklists, source questions, or correction advice unless the request asks for them. When uncertain, prefer the shorter compliant interpretation.
+Distinguish through wording between:
 
-For a short edit, diagnose the linguistic or structural fault, rewrite the passage, and verify that meaning, logical polarity, and certainty stayed intact. Preserve distinctions such as “check whether” versus “verify that,” capability versus access, identity versus permission, and observed versus inferred.
+- documented fact;
+- result actually observed;
+- scenario assembled from documented capabilities;
+- inference dependent on assumptions or coverage;
+- engineering proposal that has not been built or measured.
 
-For a new long-form article or major rewrite, use this adaptable sequence:
+Never invent an experiment, lab environment, incident, number, quotation, personal experience, or result. Do not turn a possible primitive into a proven attack chain, a graph relationship into effective permission, missing output into proof of absence, or a proposal into an existing product feature.
 
-1. Establish audience, thesis, scope, expected technical depth, and publication constraints.
-2. Reuse research already supplied or completed. Research only unresolved technical or editorial questions.
-3. Separate style sources from technical sources and map consequential claims to evidence.
-4. Decide what the article will deliberately omit. Coverage is not a substitute for judgment.
-5. Identify the article's engine before naming sections.
-6. Outline causal movement: what creates the need for the next idea, and how the reader's knowledge changes.
-7. Draft around one sustained question, mechanism, investigation, or case where possible.
-8. Self-edit in separate passes: technical truth, narrative causality, natural Hebrew, AI-pattern resistance, citations.
-9. Use independent reviewers for substantial work. Have them report findings; retain one canonical document and one editorial owner.
-10. Integrate findings by severity, then run an acceptance pass for regressions.
-11. Build the final artifact only after content stabilizes; verify text parity, RTL, links, headings, code, and visual layout.
+For research or experimental articles, maintain an internal evidence map for consequential claims. For guides, verify versions, prerequisites, commands, and checkpoints. For case studies, separate what happened from the broader lesson inferred from it.
 
-Do not force a large research process onto a paragraph edit.
+## Expose the reasoning loop
 
-## Build an article around an engine
+When the work is investigative, experimental, or reverse-engineering driven, make the article's local reasoning visible:
 
-Do not progress because the outline says the next topic is due. Progress because the present explanation creates a question, contradiction, limitation, cost, or missing piece that the next section resolves.
+1. observation or anomaly;
+2. current hypothesis;
+3. test or artifact chosen to separate plausible explanations;
+4. result and its success criterion;
+5. interpretation at the scale the result permits;
+6. changed model, next obstacle, or remaining uncertainty.
 
-Useful movements include:
+Do not force every section into this exact sequence, but do not publish a catalog of discoveries with the reasoning removed. Preserve a failure when it reveals an earlier lifecycle stage, invalidates an assumption, changes the tool, or narrows the mechanism. Label bypasses, explanations, and consequences as demonstrated, inferred, or proposed.
 
-- observation → question → explanation → limitation → next question;
-- working assumption → evidence → contradiction → revised model;
-- technical capability → operational constraint → insufficient fix → better approach;
-- mechanism → evidence → scope of the claim → consequence;
-- first solution → hidden price → narrower decision.
+For vulnerability research, track the strongest level actually established: bug or malformed state -> controlled failure -> useful primitive -> reliable exploitation -> reachable attack path -> demonstrated impact. Do not silently skip a level.
 
-Choose one movement or combine several. Do not impose a universal template. A section is justified when it changes the reader's task, question, scale, or conceptual level.
+For timing-sensitive work, record the baseline, synchronization method, relevant sources of jitter, repetition or sampling, and observable success condition. For attribution or multi-sample work, define the classification rule before the results, use a comparison or control where possible, attach confidence, and state collection bias.
 
-## Make reader knowledge change
+## Write with grounded authorial presence
 
-Record, for each major section:
+First person, humor, professional slang, direct questions, and playful headings are allowed when they arise from the material. They are not defects to remove automatically.
 
-- what the reader can explain or decide after it;
-- which earlier assumption became insufficient;
-- why the next idea is now necessary.
+Useful authorial presence shows one or more real choices:
 
-Reject an outline whose conclusions are all fully stated at the beginning and merely expanded in order. Later concepts should emerge because earlier tools, assumptions, or fixes reach their limits.
+- why a detail raised suspicion;
+- what was tried and why;
+- what failed and what changed as a result;
+- why one tool was chosen over another;
+- where documentation was insufficient;
+- which operational cost changed the decision;
+- what the author genuinely prefers and under which conditions;
+- what was omitted to keep the article focused.
 
-## Draft natural contemporary Hebrew
+Do not manufacture personality through a fictional scene, a joke in every section, random roughness, or confidence unsupported by evidence.
 
-Construct sentences directly in Hebrew. Prefer a clear actor and verb: a service grants access, a group changes an ACL, a collector returns records, an engineer rejects a change. Use English for exact product, API, schema, code, and field names when that improves recognition or precision. Use Hebrew for ordinary actions and general concepts when the Hebrew is natural.
+## Build depth through artifacts
 
-Do not purify English mechanically and do not let English hold the syntax together. Integrate necessary terms grammatically and consistently. Explain a term when it solves a problem the reader has already encountered.
+Code, output, screenshots, packet captures, diagrams, and queries are part of the argument, not decoration.
 
-Vary rhythm according to function. Let difficult mechanisms take space. Use a short sentence only when the preceding explanation has earned it. Do not give every paragraph the same claim–qualification–punchline shape.
+Before an artifact, explain why it is shown and what the reader should inspect. After it, interpret the decisive detail, state its limits, and show what it now allows the reader to understand or do. Do not translate every line into prose and do not leave a screenshot without a conclusion.
 
-## Preserve technical depth
+For a guide, each execution block should include as appropriate:
 
-When a passage is hard, determine whether the concept is hard or the prose is hard.
+- purpose;
+- prerequisites;
+- action or command;
+- expected result or checkpoint;
+- why the result matters;
+- a common failure or branch when genuinely likely.
 
-- If the concept is difficult, expose prerequisites, mechanism, conditions, and consequences patiently.
-- If the idea is simple, remove abstract nouns, passive constructions, redundant framing, and translated syntax.
+Build guides around a progressive checkpoint ladder: smallest observable behavior, local verification, composition into the larger mechanism, and final end-to-end state. For a build-an-X article, declare the supported subset as a contract, reuse one minimal artifact through the stages, and distinguish pedagogical simplification from literal system behavior.
 
-Simple language is not shallow content. Do not delete decisive predicates, preconditions, version constraints, evidence boundaries, or operational tradeoffs to make prose feel easier.
+For lifecycle or bootstrap explanations, establish the normal event order before showing the exceptional path. State where observation or instrumentation enters that order, under which versions and privileges, and what signal confirms that the interception happened at the intended stage.
 
-## Use headings after the movement is clear
+## Edit in three passes
 
-Prefer headings that state the reader's actual question, action, mechanism, or failure. Keep accepted English terms when they improve precision. Permit wit only when it remains understandable before the reader decodes the joke.
+1. **Truth and reproducibility:** claims, sources, versions, conditions, code, output, and conclusion boundaries.
+2. **Article shape:** fit to the selected mode, order, depth, transitions, artifacts, and examples.
+3. **Hebrew and voice:** syntax, English integration, rhythm, headings, first person, and generative writing patterns.
 
-Apply the realism test: would this heading plausibly appear in a contemporary Israeli technical article? A grammatically correct title may still sound literary, translated, corporate, or overconstructed.
+Do not apply anti-pattern rules mechanically. A list is appropriate in a guide; taxonomy may be the core of a reference article; "בואו נראה" can sound natural once; a playful heading can work after context has been established. The problem is automatic use that does not fit the passage's job.
 
-## Handle user checkpoints deliberately
+## Review and delivery
 
-Proceed autonomously on research execution, wording, paragraph order, citation mechanics, and routine editing. Ask the user only when a choice would materially change the thesis, audience, scope, technical depth, principal scenario, conclusion, or editorial emphasis. Present the concrete alternatives and their consequences; do not ask about ordinary phrasing.
+Honor the user's output contract before enriching it. If the user requested a report only, do not rewrite. If the user requested a draft, do not append an internal checklist. If a length was specified, apply it to the complete deliverable.
 
-## Review without surrendering authorship
+Before delivering a complete article:
 
-For substantial drafts, prefer independent roles such as technical fact checker, source auditor, Hebrew technical-language editor, narrative editor, adversarial technical reviewer, AI-pattern reviewer, and originality reviewer. Keep roles independent when possible.
+- run the relevant checks in `references/review-and-quality.md`;
+- verify that the article satisfies the selected contract in `references/article-modes.md`;
+- read the opening, headings, paragraphs around artifacts, and conclusion in sequence;
+- verify that the author's voice does not disappear after the opening and that the same rhetorical rhythm does not repeat in every paragraph;
+- ensure the conclusion is no more certain than the evidence;
+- for formatted documents, inspect RTL, code, links, images, and Hebrew-English boundaries.
 
-Reviewers should quote the passage, explain the consequence, assign `CRITICAL`, `HIGH`, `MEDIUM`, or `LOW`, and normally propose a direction rather than rewrite the whole article. If the user asks to “report only,” omit correction directions and any unrequested rewrite. The main agent integrates changes and protects the article's argument, voice, and canonical file.
-
-## Completion gate
-
-Before declaring a long Hebrew technical article complete:
-
-1. Run the checklist in `references/review-and-quality.md`.
-2. Recheck the strongest technical claims against the sources or implementation they describe.
-3. Verify that possibility, capability, effective permission, and guaranteed execution are not conflated.
-4. Read the opening, every heading, paragraph endings, and the conclusion aloud in sequence; remove repeated rhetorical shapes.
-5. Confirm that examples change the argument rather than decorate it.
-6. Confirm that the final conclusion follows from the evidence and does not upgrade the certainty.
-7. If delivering a document artifact, render and inspect it rather than trusting structural generation alone.
-
-Do not call prose “human” merely because superficial AI signals were removed. Human technical voice comes from evidence, choices, uncertainty, limits, and judgment.
+A good article does not need to be uniform. It must be credible, useful, technically deep, readable, and clear about why every major section exists.

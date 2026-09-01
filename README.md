@@ -2,6 +2,8 @@
 
 Write, edit, rewrite, and review long-form contemporary Hebrew technical articles with technical rigor.
 
+The operational instructions are written in English for clearer model behavior. Reader-facing articles are written in Hebrew by default; Hebrew language references and examples remain in Hebrew where translation would weaken the guidance.
+
 This Codex skill is designed for cybersecurity, Windows, Active Directory, infrastructure, reverse engineering, networking, and systems engineering. It helps produce Hebrew prose that reads naturally to a technically experienced Israeli audience while preserving evidence boundaries, uncertainty, and operational detail.
 
 ## What this skill does
@@ -89,16 +91,18 @@ It does not turn a hypothetical scenario into an incident, present a proposal as
 SKILL.md                         Main instructions and workflow
 agents/openai.yaml               Codex display metadata and default prompt
 references/contemporary-hebrew.md
+references/article-modes.md
 references/narrative-architecture.md
 references/technical-lexicon.md
 references/ai-writing-antipatterns.md
 references/sourcing-and-style-research.md
+references/publication-calibration.md
 references/research-provenance.md
 references/review-and-quality.md
 references/before-after-examples.md
 ```
 
-The skill loads references progressively. It reads the core Hebrew and narrative references for substantial writing work, then loads terminology, sourcing, AI-pattern, provenance, example, or review guidance only when the task requires it.
+The skill loads references progressively. It reads the Hebrew-language and article-mode references for substantial writing work, then loads narrative, terminology, sourcing, publication-calibration, AI-pattern, provenance, example, or review guidance only when the task requires it.
 
 ## Scope and limitations
 
