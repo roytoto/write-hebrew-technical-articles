@@ -33,7 +33,20 @@ A later close-reading pass added twelve complete articles, selected to span diff
 - [פירוק Anti-Cheat לגורמים](https://digitalwhisper.co.il/files/Zines/0xBB/DW187-5-ReversingAnti-Cheat.pdf)
 - [מקובץ טקסט לשפת מכונה](https://www.digitalwhisper.co.il/files/Zines/0x9D/DW157-6-BuildingCompiler.pdf)
 
-This distinction matters: automated corpus analysis supports breadth, while complete reading supports conclusions about argument, obstacle-driven progression, proof maturity, and the role of failures. Visual inspection of the two supplied exemplars additionally supports conclusions about layout and how screenshots or code participate in the article.
+A current-issue pass then added ten complete articles from the three newest issues, correcting the earlier set's bias toward older issues. The text of every article was read from beginning to end, and representative original PDF pages were visually inspected for artifact placement and code/layout behavior:
+
+- [איך מנגנון ה-Pickle של Python הפך למכרה זהב לפרצות אבטחה — issue 188, pp. 5–30](https://www.digitalwhisper.co.il/files/Zines/0xBC/DigitalWhisper188.pdf#page=5)
+- [מאימפריה להרצת קוד — issue 188, pp. 31–45](https://www.digitalwhisper.co.il/files/Zines/0xBC/DigitalWhisper188.pdf#page=31)
+- [MTE כמיקרוסקופ — issue 188, pp. 46–61](https://www.digitalwhisper.co.il/files/Zines/0xBC/DigitalWhisper188.pdf#page=46)
+- [הנתב שנשכח: ניתוח מעמיק של TP-Link WR740N — issue 188, pp. 62–93](https://www.digitalwhisper.co.il/files/Zines/0xBC/DigitalWhisper188.pdf#page=62)
+- [האשליה שבכספת — ניתוח אבטחת מנהלי סיסמאות — issue 189, pp. 6–20](https://www.digitalwhisper.co.il/files/Zines/0xBD/DigitalWhisper189.pdf#page=6)
+- [Trust, but verify — issue 189, pp. 21–29](https://www.digitalwhisper.co.il/files/Zines/0xBD/DigitalWhisper189.pdf#page=21)
+- [עבודה מרחוק — מתי נוחות הופכת למרחב תקיפה אידיאלי? — issue 189, pp. 30–45](https://www.digitalwhisper.co.il/files/Zines/0xBD/DigitalWhisper189.pdf#page=30)
+- [Path Traversal in Container Migration Solution Accelerator — issue 189, pp. 46–52](https://www.digitalwhisper.co.il/files/Zines/0xBD/DigitalWhisper189.pdf#page=46)
+- [בינה מלאכותית והגנת סייבר — פרספקטיבה של 4 שנים — issue 189, pp. 53–58](https://www.digitalwhisper.co.il/files/Zines/0xBD/DigitalWhisper189.pdf#page=53)
+- [מהגנה למודיעין: בניית Honeypot מבוסס Cloudflare — issue 187](https://digitalwhisper.co.il/files/Zines/0xBB/DW187-2-BuildingCloudflareHoneypot.pdf)
+
+This distinction matters: automated corpus analysis supports breadth, while complete reading supports conclusions about argument, obstacle-driven progression, proof maturity, and the role of failures. Across the two supplied exemplars, the current-issue sample, and representative pages from the recent PDFs, visual inspection additionally supports conclusions about layout and how screenshots, code, tables, and diagrams participate in the article. The full-reading inventory now contains 24 articles: two user-supplied exemplars, twelve cross-period reads, and ten current-issue reads.
 
 The main finding is that there is no single “Digital Whisper voice.” The publication permits length, professional English, visible author personality, humor, informal signposts, and deep technical detours. Its strongest articles earn that freedom through real artifacts, explicit reasoning, and useful technical detail. The skill therefore models publication affordances and quality signals; it does not imitate one author.
 

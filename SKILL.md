@@ -72,7 +72,8 @@ Before long-form writing, infer from the request and supplied material:
 4. the decisive technical material: code, log, packet, query, measurement, documentation, diagram, or decision;
 5. what is known, observed, inferred, and still open;
 6. what the article will deliberately leave out;
-7. the appropriate tone: investigative, hands-on, explanatory, critical, or more personal.
+7. the threat-model boundary when security is involved: protected asset, attacker capability, trust boundary, and out-of-scope conditions;
+8. the appropriate tone: investigative, hands-on, explanatory, critical, or more personal.
 
 Do not expose the brief unless the user requests an outline, plan, or editorial explanation. Ask only when a missing choice would materially change the audience, thesis, depth, main scenario, or conclusion.
 
@@ -89,6 +90,12 @@ Distinguish through wording between:
 Never invent an experiment, lab environment, incident, number, quotation, personal experience, or result. Do not turn a possible primitive into a proven attack chain, a graph relationship into effective permission, missing output into proof of absence, or a proposal into an existing product feature.
 
 For research or experimental articles, maintain an internal evidence map for consequential claims. For guides, verify versions, prerequisites, commands, and checkpoints. For case studies, separate what happened from the broader lesson inferred from it.
+
+Use a source-fidelity ladder when the target cannot be inspected directly: the original artifact and runtime are strongest; first-party patches or advisories and faithful reproductions come next; compatible reimplementations, documentation summaries, and analogies may generate hypotheses but do not validate behavior in the original target. Record the exact artifact, version, hash, hardware revision, configuration, and normalization or extraction steps when they affect the claim.
+
+Treat the observation mechanism as part of the experiment. State what the logger, debugger, emulator, sanitizer, hardware feature, query, or collection pipeline can reveal and what it cannot. Absence of a signal is not proof that the phenomenon did not occur. Where practical, validate a consequential result with an independent signal such as a repeated acquisition, cryptographic check, runtime trace, controlled comparison, or first-party fix.
+
+Every published safeguard, limitation, and result must agree with the code, configuration, or artifact shown. If an excerpt omits a claimed control, label the omission explicitly. Never describe an illustrative score, synthetic log, or proposed threshold as a measured production result.
 
 ## Expose the reasoning loop
 

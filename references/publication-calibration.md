@@ -126,6 +126,23 @@ A second close-reading pass covered twelve complete articles across privilege es
 
 The less successful passages in the same articles also supplied negative calibration: broad conclusions from one sample, obsolete or unsafe setup guidance, code presented without an expected result, long taxonomies before the research question, and proposed bypasses described beside demonstrated ones without labels. Publication authenticity is not a reason to preserve these weaknesses.
 
+## Lessons from ten full reads in the three newest issues
+
+A current-issue pass read all nine articles in issues 188–189 and one additional article from issue 187. It was used to correct the age bias of the earlier full-reading set and added these rules:
+
+- **Begin security evaluation at the boundary.** State what the control protects, the attacker's capability, and what changes once the endpoint, client, or runtime is already compromised.
+- **Separate detector visibility from bug existence.** Hardware tagging, crash logs, emulators, sanitizers, and telemetry change what can be observed; a silent run is not automatically a clean run.
+- **Use a source-fidelity ladder.** An open-source reimplementation or analogy can reveal where to look, but the original binary, device, runtime, or first-party patch must carry the target-specific conclusion.
+- **Require independent validation for decisive candidates.** Repeated flash reads, a cryptographic MAC check, a runtime trace, or a controlled comparison is stronger than a plausible string, screenshot, or callback alone.
+- **Label impact maturity locally.** A demonstrated denial of service, a corrupted allocator pointer, and a plausible RCE path are three different results.
+- **Make trust invariants explicit.** In business-logic research, a client request is a claim; the server-side invariant and atomicity boundary are the mechanism.
+- **Keep code and prose consistent.** Do not claim IP-validated bot allowlisting when the shown code trusts only a user-agent substring; label omitted production controls.
+- **Measure operational success.** Scoring, tarpitting, AI assistance, and architecture improvements need baselines, observation windows, false-positive rates, latency or cost, and limitations.
+- **Use recent publication work as calibration, not authority.** The same issues include excellent evidence chains and unsupported absolutes. Verify protocols, CVEs, standards, vendor behavior, and quantitative claims in primary sources.
+- **Preserve safety and disclosure context.** State ownership or authorization, the lab boundary, redactions, data-minimization choices, disclosure status, and the safe limit of reproduction.
+
+The visual pass also reinforced that screenshots and code blocks work best when the surrounding paragraph gives the reader a precise inspection task. Attractive syntax highlighting or a severity graphic does not turn an illustrative example into evidence.
+
 ## Medium patterns not to inherit automatically
 
 - clickbait titles whose promise exceeds the technical result;

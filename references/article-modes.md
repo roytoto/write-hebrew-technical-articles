@@ -47,9 +47,11 @@ The article does not need to preserve the complete research chronology. Remove p
 ### Evidence and artifacts
 
 - Give sample origin, version, hash, lab conditions, or time range when they affect interpretation.
+- Use compatible implementations, decompilations, documentation, and analogies to form hypotheses; validate the conclusion against the original artifact or runtime whenever the claim is about that target.
 - Show the code, request, trace, or output containing the decisive detail.
 - Separate observed behavior from suspected behavior in other versions or samples.
 - Describe a failed reproduction without treating it as proof that the mechanism is impossible.
+- Describe the observation instrument and its blind spots. A platform that cannot emit the relevant signal cannot support a negative conclusion about the underlying behavior.
 - For classification or attribution research, state the rule before presenting the result, compare against a plausible alternative, attach confidence, and name collection bias.
 
 ### Ending
@@ -91,6 +93,8 @@ For every artifact, state what was marked, what was inferred, and what may be ve
 
 Track exploit maturity explicitly when relevant: bug or malformed state, controlled failure, useful primitive, reliable exploitation, reachable path, and demonstrated impact. Stop at the strongest stage supported by the evidence.
 
+State the authorization or lab boundary, target ownership, redactions, and disclosure status when operational exploit material is included. A callback, crash, or controlled pointer overwrite proves only the stage it directly demonstrates; explain any further inference and the alternatives ruled out.
+
 ### Ending
 
 Return to the complete chain: attacker capability, prerequisites, current remediation state, remaining behavior, and untested branches. Defensive guidance must connect to a primitive or stage in the chain rather than becoming a generic best-practices list.
@@ -125,6 +129,8 @@ When an experiment fails, distinguish "the mechanism did not work" from "the mea
 ### Evidence and artifacts
 
 Include commands, configuration, dataset, repetition count, timing, metrics, and anomalies only to the level required for evaluation or reproduction. A chart without defined axes and units is not evidence.
+
+Name the detector or measurement path, its sampling or triggering conditions, and its blind spots. When two environments expose different signals, separate a change in observability from a change in the phenomenon itself.
 
 For timing-sensitive experiments, include the serial baseline, synchronization method, relevant connection or processing jitter, repetition count, and observable success criterion.
 
@@ -263,6 +269,8 @@ Open with a concrete claim, recurring field condition, or common assumption the 
 - implication for a decision.
 
 The voice may be sharp, personal, or humorous. Do not turn the opposing position into a caricature and do not use authority in place of evidence.
+
+For a retrospective, keep a claim ledger: original claim, current observation, source or measurement, confidence, and revised conclusion. Capability, adoption, speed, accuracy, and trend claims need a baseline and evidence; a persuasive chronology is not a benchmark.
 
 ### Ending
 
